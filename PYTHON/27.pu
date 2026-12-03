@@ -1,0 +1,7 @@
+words = input("Enter words separated by spaces: ").split()
+largest = ""
+for word in words:
+    if len(word) > len(largest):
+        largest = word
+print("Largest word:", largest)
+print("Length:", len(largest))
